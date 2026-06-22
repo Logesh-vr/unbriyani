@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Project-specific generated metrics & caches
+team_metrics.txt
+recent_chat.txt
+chat_vault.txt
+team_profile.txt
+
+# Chat Exports & contact files (sensitive data)
+WhatsApp Chat with *.txt
+WhatsApp Chat*.txt
+Whatsapp_chat/
+*.vcf
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
